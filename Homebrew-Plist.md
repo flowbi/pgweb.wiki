@@ -33,5 +33,5 @@ Example plist for OSX:
 </plist>
 ```
 
-You can use tools like [lunchy](https://github.com/sosedoff/lunchy-go) to manage application
+You can use tools like [lunchy](https://github.com/flowbi/lunchy-go) to manage application
 plists.

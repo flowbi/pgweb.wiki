@@ -14,13 +14,13 @@ Pgweb binaries and source code for each version is distributed via [Github Relea
 Download an [official][3] Pgweb image:
 
 ```
-docker pull sosedoff/pgweb
+docker pull flowbi/pgweb
 ```
 
 Or use Github Container Registry:
 
 ```
-docker pull ghcr.io/sosedoff/pgweb:latest
+docker pull ghcr.io/flowbi/pgweb:latest
 ```
 
 ### Mac
@@ -37,7 +37,7 @@ brew install pgweb
 Download and install Pgweb manually:
 
 ```
-curl -s https://api.github.com/repos/sosedoff/pgweb/releases/latest \
+curl -s https://api.github.com/repos/flowbi/pgweb/releases/latest \
   | grep linux_amd64.zip \
   | grep download \
   | cut -d '"' -f 4 \
@@ -47,6 +47,6 @@ curl -s https://api.github.com/repos/sosedoff/pgweb/releases/latest \
   && mv pgweb_linux_amd64 /usr/local/bin/pgweb
 ```
 
-[1]: https://github.com/sosedoff/pgweb/releases
+[1]: https://github.com/flowbi/pgweb/releases
 [2]: http://brew.sh 
-[3]: https://hub.docker.com/r/sosedoff/pgweb/tags
+[3]: https://hub.docker.com/r/flowbi/pgweb/tags

@@ -10,18 +10,18 @@ natively, on OSX there are few ways of installing it:
 
 ### Pull Image
 
-Pgweb has an official docker image: https://hub.docker.com/r/sosedoff/pgweb/
+Pgweb has an official docker image: https://hub.docker.com/r/flowbi/pgweb/
 
 To pull latest version, run:
 
 ```
-docker pull sosedoff/pgweb
+docker pull flowbi/pgweb
 ```
 
 Or pull from Github Container Registry:
 
 ```
-docker pull ghcr.io/sosedoff/pgweb:latest
+docker pull ghcr.io/flowbi/pgweb:latest
 ```
 
 ### Build Image
@@ -43,7 +43,7 @@ docker run -d -p 5432:5432 --name db -e POSTGRES_PASSWORD=postgres postgres
 Then start pgweb container:
 
 ```
-docker run -p 8081:8081 --link db:db -e DATABASE_URL=postgres://postgres:postgres@db:5432/postgres sosedoff/pgweb
+docker run -p 8081:8081 --link db:db -e DATABASE_URL=postgres://postgres:postgres@db:5432/postgres flowbi/pgweb
 ```
 
 It should start web server on `http://localhost:8081`
@@ -55,7 +55,7 @@ If you already have a `postgres` container in your setup, you can add `pgweb` to
 pgweb:
   container_name: pgweb  # optional
   restart: always  # optional
-  image: sosedoff/pgweb
+  image: flowbi/pgweb
   ports: 
     - "8081:8081" 
   links: 
